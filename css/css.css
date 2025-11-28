@@ -1,0 +1,59 @@
+/* body part open */
+body{
+    padding: 0px 0px;
+    margin: 0px 0px;
+    font-family:Raleway sans-serif;
+}
+/* body part close */
+    .banner{
+        background: url(extended_2.jpg) no-repeat left;
+        width: 100% !important;
+        height: 700px;
+        background-size: cover;
+    }
+    .all{
+        margin-top: 130px;
+    }
+
+
+    @media (min-width: 500px) and (max-width: 767.98px){
+.banner{
+        background: url(extended_2.jpg) no-repeat left;
+        width: 100% !important;
+        height: 291px;
+        background-size: cover;
+    }
+    .all{
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px ;
+        width: 50% !important;
+
+    }
+    .No1{
+        margin: 5px 0px 0px 0px !important;
+        padding: 0px 0px 0px 0px !important;
+    }
+    .No1 h1{
+        font-size: 18px;
+        padding-bottom: 7px;
+    }
+    .No1 p{
+        font-size: 8px;
+        line-height: 18px !important;
+        margin: 0px 0px 0px 0px;
+    }
+    .No1 a{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+    }
+      .No1 button{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+    }
+
+
+
+    
+
+
+    }

@@ -1,0 +1,1058 @@
+/* body part open */
+body{
+    padding: 0px 0px;
+    margin: 0px 0px;
+    font-family:Raleway sans-serif;
+}
+/* body part close */
+   .banner{
+        background: url(extended_2.jpg) no-repeat left;
+        width: 100% !important;
+        height: 700px;
+        background-size: cover;
+    }
+    .all{
+        margin-top: 62px;
+    }
+
+    /* about part open */
+    .banner1{
+      background: url(school-education-students-life-teen-girl-back-school-knowledge-day-education-college-girl-student-isolated-red-september-1-copy-space-banner-knowledge-education_474717-176375.jpg) no-repeat left;
+    width: 100% !important;
+    height: 230px;
+    background-size: cover;
+    background-position: top -24px left 0px;
+    }
+    /* about part close */
+
+/* section part open */
+.img1 img{
+    margin-top:60px;
+    height: 600px;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+
+/* section part close */
+
+/* gallery part open */
+.tia img{
+    width: 100%;
+    height: 650px;
+}
+.mack2{
+    margin: 0px 0px 30px 0px;
+    padding: 0px 0px 0px 0px;
+}
+.float{
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;
+}
+/* gallery part close */
+
+/* number part open */
+.and h1{
+    font-family: cursive;
+    color: white;
+}
+.and p{
+    color: green;
+}
+.group{
+    background-color: #F7F7F7;
+}
+/* number part close */
+
+/* worker part open */
+.best{
+    background-color:#F8F9FA;
+    height: 480px;
+    
+}
+.bod{
+    border-left: 1px solid;
+    border-right: 1px solid ;
+}
+.gain img{
+    width: 145px;
+    height: 145px;
+    box-shadow: 0px 0px 2px;
+}
+.gain a img{
+    width: 130px;
+    height: 43px;
+}
+/* worker part close */
+
+/* skill part open */
+.skill1 img{
+    width: 100%;
+    height: 600px;
+}
+.headon img{
+    width: 100%;
+    height: 260px;
+}
+.headon{
+    border: 10px solid #F0F0F1;
+}
+/* skill part close */
+
+/* information part open */
+.main{
+    background-color: #1E272E;
+    height: 705px;
+}
+.part1 img{
+    width: 100%;
+    height: 600px;
+}
+/* information part close */
+
+/* card parrt open */
+.dox{
+    background-color: #F5F5F5;
+    height: 670px;
+}
+.number{
+    padding: 0px 0px;
+    margin: 0px 0px;
+    float: left;
+}
+.number img{
+     padding: 0px 0px;
+    margin: 0px 0px;
+    float: left;
+
+
+}
+/* card part close */
+
+/* email part open */
+.email{
+    height: 157px;
+    margin-top: 37px;
+}
+.email input{
+    width: 980px;
+    padding: 14px 0px 14px 20px;
+    border-radius: 4px;
+    font-size: 19px;
+    margin: 0px -6px 0px 40px;
+    border: 1px solid #ebe2e2;
+}
+.email button{
+    margin-left: 0px;
+    padding: 14px 0px 14px 3px;
+    border-radius: 4px;
+    font-size: 19px;
+    width: 228px;
+    border: 1px solid #ebe2e2;
+    color: white;
+    background-color: #283037;
+}
+.contact{
+    height: 260px;
+}
+.cat p{
+    margin: 0px ;
+    padding: 15px 0px 15px 0px;
+}
+
+/* email part close */
+
+
+/* last part open */
+.color{
+    background-color: #1E272E;
+    height: auto;
+}
+.bat{
+    width: 300px;
+     background-color: #1E272E;
+     border: 1px solid white;
+}
+.arrow i{
+    background-color: #2E373E;
+    padding: 9px 26px 8px 16px;
+    margin-top: 25px;
+    margin-bottom: 80px;
+    color: white;
+    border-radius: 4px;
+}
+/* last part close */
+
+.can{
+    background-color: #1C252B;
+    margin: 0px 0px 0px 0px;
+}
+
+/* Form part open */
+.form{
+    background-image: url(banner\ 1.jpg);
+    height: 810px;
+    background-size: cover;
+}
+.mobile{
+    margin-top: 390px
+}
+/* Form part close */
+
+
+
+/* about part open */
+.above{
+    background-color: #F2F2F3;
+    height: 60px;
+}
+.about-section span{
+    margin-top: 20px !important;
+}
+/* about part close */
+
+
+/* evets part open */
+.thrust img{
+    width: 100%;
+}
+.thrust1 img{
+    width: 100%;
+}
+.bounce{
+    padding-top: 100px;
+}
+.bounce1{
+    padding-top: 100px;
+}
+
+
+/* evets part close */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Contact part open */
+.main-height{
+    height: 770px;
+}
+.come{
+    background-color: #F2F2F3;
+}
+
+/*contact form part open  */
+.wound{
+    height: 180px !important;
+}
+/*contact form part close  */
+
+/* iframe part open */
+.burst iframe{
+    width: 100%;
+    height: 400px;
+}
+/* iframe part close */
+/* Contact part close */
+
+/* event part open */
+.main1-height{
+    height: 1900px;
+}
+
+
+/* event part close */
+
+/* dropdown part open */
+.biggie img{
+    width: 100% ;
+    height: 230px;
+}
+
+hr{
+    width: auto;
+    min-width: 325px;
+    
+}
+/* dropdown part close */
+
+
+
+
+
+
+
+/* mobile media query open*/
+@media (min-width: 500px) and (max-width: 767.98px)
+{
+
+    .banner{
+        background: url(extended_2.jpg) no-repeat left;
+        width: 100% !important;
+        height: 291px;
+        background-size: cover;
+    }
+    .all{
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px ;
+        width: 50% !important;
+
+    }
+    .No1{
+        margin: 5px 0px 0px 0px !important;
+        padding: 0px 0px 0px 0px !important;
+    }
+    .No1 h1{
+        font-size: 18px;
+        padding-bottom: 7px;
+    }
+    .No1 p{
+        font-size: 8px;
+        line-height: 18px !important;
+        margin: 0px 0px 0px 0px;
+    }
+    .No1 a{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+    }
+      .No1 button{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+    }
+
+/* about part open */
+    .banner1{
+      background: url(school-education-students-life-teen-girl-back-school-knowledge-day-education-college-girl-student-isolated-red-september-1-copy-space-banner-knowledge-education_474717-176375.jpg) no-repeat left;
+    width: 100% !important;
+    height: 200px;
+    background-size: cover;
+    background-position: top;
+    }
+    /* about part close */
+
+/* section part open */
+ .img2{
+        width: 100% !important;
+        margin: 34px 0px 0px 7px !important;
+    }
+    .ans1{
+        width: 100% !important;
+        margin: 0px 0px 35px 0px !important;
+    }
+    .img2 img{
+        height: 370px;
+        margin: 0px 0px;
+    }
+    .ans h4,h1{
+        text-align: center;
+        
+    }
+/* section part close */
+
+/* design part open */
+.take{
+    width: 100% !important;
+}
+/* design part close */
+
+/* gallery part  open */
+.manshu{
+    width: 100% !important;
+}
+.manshu img{
+    height: 500px;
+}
+.mack{
+    width: 100% !important;
+}
+.mack2{
+    width: 100% !important;
+    margin-bottom: 30px;
+}
+.mack3{
+    width: 100% !important;
+}
+.mack3 img{
+    height: 400px;
+}
+/* gallery part  close */
+
+/* number part open */
+.and1{
+    width: 50% !important;
+}
+/* number part close */
+
+/* worker part open */
+.best{
+    width: 80% !important;
+    margin-bottom: 30px;
+    margin-left: 55px;
+}
+.bod{
+    border: none;
+}
+/* worker part close */
+
+/* skill part open */
+.bar{
+        width: 100% !important;
+    }
+    .skill1 img{
+        height: 400px
+    }
+    .min{
+        width: 90% !important;
+    }
+    .none{
+        margin-left: 20px;
+    }
+    .none h6{
+        font-size: 25px;
+        color: #05C46B !important;
+    }
+    .none h1{
+        font-size: 37px;
+        line-height: 44px;
+        font-family: sans-serif;
+        text-align: left;
+    }
+    .none p{
+        font-weight: bold;
+    }
+/* skill part close */
+/* section part open */
+.clock{
+    width: 90% !important;
+    margin-left: 25px;
+    margin-bottom: 10px;
+}
+.clock img{
+    height: 300px;
+}
+/* section part close */
+
+/* information part open */
+.main{
+    height: 1125px !important;
+}
+.part1 {
+    width: 100% !important;
+    margin-left: 8px;
+}
+.part1 img{
+    height: 500px;
+
+}
+.part2{
+    width: 93% !important;
+
+}
+.info h6{
+    font-size: 25px;
+    text-align: center;
+
+}
+.info h1{
+    font-size: 33px;
+    float: left;
+
+}
+.part2 p{
+    margin-left: 20px;
+}
+.part2 a{
+    margin-left: 20px;
+}
+
+/* information part close */
+/* card part open */
+.dox{
+    height: 970px;
+}
+.mock{
+    width: 100% !important;
+    padding: 0px 0px;
+    margin-bottom: 20px;
+    
+}
+/* card part close */
+
+/* email part open */
+
+.email{
+    height: 153px;
+    margin-top: 24px;
+}
+.email input{
+    width: 214px;
+    padding: 16px 0px 16px 34px;
+    border-radius: 4px;
+    font-size: 19px;
+    margin: 0px 0px 0px 40px;
+    border: 1px solid #ebe2e2;
+}
+.email button{
+    margin-left: 0px;
+    padding: 15px 0px 15px 0px;
+    border-radius: 4px;
+    font-size: 19px;
+    width: 160px;
+    border: 1px solid #ebe2e2;
+    color: white;
+    background-color: #283037;
+}
+.contact{
+    height: 200px;
+}
+
+/* email part close */
+
+/* Last part open */
+.square{
+    width: 100% !important;
+}
+.cube h1{
+    text-align: left;
+}
+.cube1 h1{
+    text-align: left;
+}
+.cube3 h1{
+    text-align: left;
+}
+.square1{
+    width: 50% !important;
+}
+.square2{
+    width: 95% !important;
+    }
+
+/* Last part close */
+/* form part open */
+
+
+.hang1{
+    width: 100% !important;
+}
+.mobile {
+    margin-top: 20px;
+}
+.mobile h1{
+    font-size: 40px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.hang{
+    width: 100% !important;
+}
+.form{
+    height: 1000px;
+    margin-bottom: 40px;
+}
+/* form part close */
+
+
+/* contact part open */
+.full-1{
+    width: 100% !important;
+    margin-bottom: 40px;
+}
+.main-height{
+    height: 1100px;
+
+}
+
+/* contact part close */
+
+/* event part open */
+.yield{
+    width: 100% !important;
+}
+.bounce{
+    padding-top: 50px;
+}
+.bounce1{
+    padding-top: 150px;
+    margin-bottom: 50px;
+}
+.thrust1 img{
+    margin-bottom: 150px;
+}
+.main1-height{
+    height: 3100px;
+}
+/* event part close */
+
+
+
+/* dropdown part open */
+.stubborn{
+    width: 90% !important;
+    margin-left: 20px;
+}
+.biggie img{
+    height: 280px;
+}
+
+
+/* dropdown part close */
+
+
+
+
+
+
+
+
+/* mobile media query close*/
+}
+
+/*tab media query open  */
+@media (min-width: 768px) and (max-width: 991.98px)
+{
+    
+
+    .banner{
+        background: url(extended_2.jpg) no-repeat left;
+        width: 100% !important;
+        height: 450px;
+        background-size: cover;
+    }
+    .all{
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px;
+        width: 50% !important;
+    }
+    .No1{
+        margin: 40px 0px 0px 0px !important;
+        padding: 0px 0px 0px 0px !important;
+    }
+    .No1 h1{
+        font-size: 32px;
+        padding-bottom: 7px;
+    }
+    .No1 p{
+        font-size: 16px;
+        line-height: 29px !important;
+        margin: 0px 0px 9px 0px;
+    }
+    .No1 a{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+        margin: 0px 0px 0px 0px;
+    }
+      .No1 button{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+        margin: 0px 0px 0px 5px;
+    }
+
+    /* about part open */
+    .banner1{
+      background: url(school-education-students-life-teen-girl-back-school-knowledge-day-education-college-girl-student-isolated-red-september-1-copy-space-banner-knowledge-education_474717-176375.jpg) no-repeat left;
+    width: 100% !important;
+    height: 200px;
+    background-size: cover;
+    background-position: top;
+    }
+    /* about part close */
+
+/* section part open */
+ .img2{
+        width: 100% !important;
+    }
+    .ans1{
+        width: 100% !important;
+        
+    }
+
+/* section part CLOSE */
+    
+/* design part open */
+.take{
+    width: 100% !important;
+}
+/* design part close */
+/* galley part open */
+.mack{
+    width: 100% !important;
+}
+.mack2{
+    width: 100% !important;
+    margin-bottom: 20px;
+}
+.mack3{
+    width: 100% !important;
+}
+/* galley part open */
+
+/* worker part open */
+.best{
+    width: 100% !important;
+    margin-bottom: 30px;
+    /* margin-left: 55px; */
+}
+.bod{
+    border: none;
+}
+/* worker part close */
+
+/* section part open */
+.clock{
+    width: 85% !important;
+    margin-left: 35px;
+    margin-bottom: 10px;
+}
+.headon img{
+    height: 400px;
+}
+/* section part close */
+
+/* information part open */
+.main{
+    height: 1147px !important;
+}
+.part1 {
+    width: 75% !important;
+    margin-left: 80px;
+}
+.part1 img{
+    height: 559px;
+}
+.part2{
+    width: 76% !important;
+    margin-left: 78px;
+}
+.info h6{
+    font-size: 25px;
+
+}
+.info h1{
+    font-size: 33px;
+
+}
+
+/* information part close */
+
+/* card part open */
+.dox{
+    height: 820px;
+}
+.mock{
+    width: 100% !important;
+    padding: 0px 0px;
+    margin-bottom: 20px;
+    margin-left: 10px;
+}
+/* card part close */
+
+
+/* email part open */
+
+.email{
+    height: 153px;
+    margin-top: 24px;
+}
+.email input{
+    width: 350px;
+    padding: 15px 0px 15px 35px;
+    border-radius: 4px;
+    font-size: 19px;
+    margin: 0px -6px 0px 40px;
+    border: 1px solid #ebe2e2;
+}
+.email button{
+    margin-left: 0px;
+    padding: 15px 0px 15px 0px;
+    border-radius: 4px;
+    font-size: 19px;
+    width: 165px;
+    border: 1px solid #ebe2e2;
+    color: white;
+    background-color: #283037;
+}
+.contact{
+            height: 200px;
+        width: 85% !important;
+        margin-left: 45px;
+}
+
+
+
+
+/* email part close */
+
+/* Last part open */
+.square{
+    width: 30% !important;
+}
+.cube h1{
+    text-align: left;
+}
+.cube1 h1{
+    text-align: left;
+}
+.cube3 h1{
+    text-align: left;
+}
+.square1{
+    width: 35% !important;
+}
+.square2{
+    width: 61% !important;
+
+/* Last part close */
+}
+
+ .bar{
+        width: 100% !important;
+    }
+    .skill1 img{
+    /* width: 942px; */
+        height: 600px;
+    }
+
+    
+    .min{
+        width: 90% !important;
+    }
+    .none{
+        margin-left: 20px;
+    }
+    .none h6{
+        font-size: 25px;
+        color: #05C46B !important;
+    }
+    .none h1{
+        font-size: 37px;
+        line-height: 44px;
+        font-weight: 800px;
+        font-family: sans-serif;
+    
+
+    }
+    .none p{
+        font-weight: bold;
+    }
+
+    /* form part open */
+
+
+.hang1{
+    width: 80% !important;
+    margin-left: 65px;
+}
+.mobile {
+    margin-top: 20px;
+}
+.mobile h1{
+    font-size: 40px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.hang{
+    width: 87% !important;
+    margin-left: 55px;
+}
+.form{
+    height: 940px;
+    margin-bottom: 40px;
+}
+/* form part close */
+
+
+/* event part open */
+.main1-height{
+    height: 1400px !important;
+}
+.bounce{
+    margin: 0px ;
+    padding: 10px 0px 50px 0px;
+}
+
+.bounce1{
+    margin: 0px ;
+    padding: 10px 0px 50px 0px;
+}
+
+/* event part close */
+
+/* dropdown part open */
+.stubborn{
+    width: 90% !important;
+    margin-left: 20px;
+}
+.biggie img{
+    height: 400px;
+}
+.hr{
+    width: 100px;
+}
+
+/* dropdown part close */
+
+}
+
+
+
+
+
+
+/*tab media query close  */
+
+
+
+
+
+
+/*mini laptop media query open  */
+@media (min-width: 992px) and (max-width: 1199px)
+{
+
+     .banner{
+        background: url(extended_2.jpg) no-repeat left;
+        width: 100% !important;
+        height: 587px;
+        background-size: cover;
+    }
+    .all{
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px;
+        width: 50% !important;
+    }
+    .No1{
+        margin: 40px 0px 0px 0px !important;
+        padding: 0px 0px 0px 0px !important;
+    }
+    .No1 h1{
+        font-size: 32px;
+        padding-bottom: 7px;
+    }
+    .No1 p{
+        font-size: 16px;
+        line-height: 29px !important;
+        margin: 0px 0px 9px 0px;
+    }
+    .No1 a{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+        margin: 0px 0px 0px 0px;
+    }
+      .No1 button{
+        padding: 5px 5px 5px 5px;
+        font-size: 15px;
+        margin: 0px 0px 0px 5px;
+    }
+    
+       .banner1{
+      background: url(school-education-students-life-teen-girl-back-school-knowledge-day-education-college-girl-student-isolated-red-september-1-copy-space-banner-knowledge-education_474717-176375.jpg) no-repeat left;
+    width: 100% !important;
+    height: 200px;
+    background-size: cover;
+    background-position: top;
+    }
+
+
+/* section part open */
+ .img2{
+        width: 100% !important;
+    }
+    .ans1{
+        width: 100% !important;
+    }
+
+/* section part CLOSE */
+    /*gallery part open  */
+    .mack3 img{
+        height: 600px;
+
+    }
+    /*gallery part close  */
+
+    /* section part open */
+    .clock img{
+    height: 250px;
+}
+
+/*
+    /* section part close */
+
+    /* email part open */
+
+.email{
+    height: 153px;
+    margin-top: 24px;
+}
+.email input{
+    width: 458px;
+    padding: 15px 0px 15px 35px;
+    border-radius: 4px;
+    font-size: 19px;
+    margin: 0px -6px 0px 40px;
+    border: 1px solid #ebe2e2;
+}
+.email button{
+    margin-left: 0px;
+    padding: 15px 0px 15px 0px;
+    border-radius: 4px;
+    font-size: 19px;
+    width: 253px;
+    border: 1px solid #ebe2e2;
+    color: white;
+    background-color: #283037;
+}
+.contact{
+            height: 250px;
+            width: 85% !important;
+            margin-left: 45px;
+}
+
+/* email part close */
+/* events part open    */
+.main1-height{
+    height: 1700px;
+}
+.bounce{
+    margin: 0px ;
+    padding: 10px 0px 50px 0px;
+}
+
+.bounce1{
+    margin: 0px ;
+    padding: 10px 0px 50px 0px;
+}
+/* events part close */
+hr{
+    width: auto;
+    min-width: 100px;
+}
+}
+
+
+@media (min-width: 1199px) and (max-width: 1399px)
+
+{
+    /* email part open */
+.email input{
+    width: 770px;
+    padding: 15px 0px 15px 35px;
+    border-radius: 4px;
+    font-size: 19px;
+    margin: 0px -6px 0px 40px;
+    border: 1px solid #ebe2e2;
+}
+
+
+/* email part close */
+}
